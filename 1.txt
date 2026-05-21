@@ -1,0 +1,588 @@
+1 .1. OUTLINE OF THE LIFE HISTORY
+
+The rice plant usually takes 3–6 months from germination to maturity, depending on the variety and the environment under which it is grown. During this period,rice completes basically two distinct sequential growth stages: vegetative and reproductive. The reproductive stage is subdivided into preheading and  postheading periods. The latter is better known as the ripening period. Yield capacity, or the potential size of crop yield, is primarily determined during preheading. Ultimate yield, which is based on the amount of starch that fills spikelets, is largely determined during postheading. Hence, agronomically, it is convenient to regard the life history of rice in terms of three growth stages: vegetative, reproductive, and ripening. The vegetative stage refers to a period from germination to the initiation of panicle primordia; the reproductive stage, from panicle primordia initiation to heading; and the ripening period, from heading to maturity. A 120-day variety, when planted in a tropical environment, spends about 60 days in the vegetative stage, 30 days in the reproductive stage, and 30 days in the ripening period. The vegetative stage is characterized by active tillering, gradual increase in plant height, and leaf emergence at regular intervals. All contribute to increasing the leaf area that receives sunlight. Tillering may start when the main culm develops the 5th or 6th leaf. Active tillering refers to a stage when tillering rate — the increase in tiller number per unit of time — is high. The maximum tiller number stage follows active tillering. It is a stage when tiller number per plant or per square meter is maximum — before or after the initiation of panicle primordia, depending on a variety's growth duration. Because tiller number declines after the maximum tiller number stage, there is a period before that stage (often called the end stage of effective tillering) when the tiller number becomes numerically equal to panicle number at maturity. That does not necessarily mean that tillers developed after the end stage will not bear panicles. But tillers developed at early growth stages normally produce panicles, while those developed later may or may not. The reproductive growth stage is characterized by culm elongation (which increases plant height), decline in tiller number, emergence of the flag leaf (the last leaf), booting, heading, and flowering. Initiation of panicle primordia usually dates back to about 30 days before heading.Agronomists often refer to topdressing nitrogen fertilizer at panicle initiation – a stage about 25 days before heading when the panicle has grown about 1 mm long and can be recognized visually or with a magnifying lens. But initiation of panicle primordia can be recognized only under a microscope. Internode elongation usually begins around the initiation of panicle primordia and continues until heading. The top five internodes may be elongated at heading. For this reason, the reproductive growth stage is sometimes called the internode elongation stage. Heading means panicle exsertion. Spikelet anthesis (or flowering) begins with panicle exsertion, or on the following day. Consequently, heading is considered a synonym for anthesis in terms of calendar days in the life history of rice. It takes 10–14 days for a crop to complete heading because there is variation in panicle exsertion within tillers of the same plant and between plants in the same field. Agronomically, heading is usually defined as the time when 50% of the panicles have exserted. Anthesis normally occurs between 0800 and 1300 in tropical environments. Fertilization is completed within 5–6 hours later. Only a very few spikelets have anthesis in the afternoon. When the temperature is low, however, anthesis may start late in the morning and last until late afternoon. Within the same panicle it takes 7–10 days for all the spikelets to complete anthesis; most spikelets complete anthesis within 5 days.
+Ripening follows fertilization, and may be subdivided into milky, dough, yellow-ripe, and maturity stages. These terms are primarily based on the texture
+and color of growing grains. Ripening is characterized by leaf senescence and grain growth — increases in grain size and weight and changes in grain color.
+During active grain growth, both fresh and dry grain weights increase. Toward maturity, however, dry weight increases slowly but fresh weight decreases as a
+result of water loss. The length of ripening, largely affected by temperature, ranges from about 30 days in the tropics to 65 days in cool, temperate regions such as Hokkaido, Japan, and New South Wales, Australia. The basic processes in the life history of rice can be applied to any cultivation
+system, with some modifications. First, differences in growth duration are primarily due to differences in the length of the vegetative growth stage. The length of the reproductive stage plus the ripening period may be considered about the same for any variety under a given environment. Early maturing varieties have short vegetative stages. As a consequence, they may initiate panicle primordia before the maximum tiller number stage and heading may be staggered because later tillers may produce panicles. Late-maturing varieties have long periods of vegetative stage and may reach the maximum tiller number stage before initiation of panicle primordia. The period from the maximum tiller number stage to initiation of panicle primordia is sometimes referred to as vegetative-lag phase (Tanaka et al 1964). When the length of the vegetative stage is adequate, the plant initiates panicle primordia right after the maximum tiller number stage. In the tropics, this is normally attained by a 120-day variety. Second, direct-seeded rice normally starts tillering earlier than transplanted rice because its growth proceeds without the setback caused by growth damage during uprooting. Each direct-seeded rice plant, however, usually produces 2–5 tillers while each transplanted rice plant produces 10-30. Thus, tillering is much less important in direct-seeded rice. Third, growth duration of the same variety may be slightly different between the transplanted and direct-seeded crops. Transplanted rice usually takes about 1 week more to mature because its growth has been disturbed by uprooting.
+
+1.2. SEED AND GERMINATION
+
+1.2.1. Morphology
+
+The rice grain, commonly called a seed, consists of the true fruit or brown rice (caryopsis) and the hull, which encloses the brown rice. Brown rice is
+largely composed of embryo and endosperm. The surface contains several thin layers of botanically differentiated tissues that enclose the embryo and endosperm The palea, lemma, sterile lemmas, and rachilla constitute the hull of indica rices. In japonica rices, however, because of the nonshattering characteristic, the hull usually includes rudimentary glumes and perhaps aportion of the pedicel. The lemma is larger than the palea, and covers about two-thirds of the surface area of matured brown rice. The edges of the palea fit inside those of the lemma so that the hull closes tightly. A single grain weighs about 12–44 mg at 0% moisture content. Grain length, width, and thickness vary widely among varieties. Hull weight averages about 21% of the total grain weight. For convenience, the proportion of hull to grain is considered 20%. Conversion factors of 0.8 and 1.25 are usually used to obtain brown-rice weight from grain weight, and grain weight from brown-rice weight, respectively.
+
+1.2.2. Dormancy
+
+Most indica rices have a grain dormancy of several weeks or longer, a desirable varietal trait in tropical areas where rains frequently occur during the harvesting period and temperature stays at optimum for germination all the year round. Nondormant or weakly dormant grain often germinates in situ under such conditions and especially when the crop lodges into standing water. Several methods to break rice dormancy are available. The simplest is to heat
+the seed at about 50°C in an open system for 4-5 days. Seed exposed directly to heat is not injured, but seed sealed to prevent loss of moisture may be killed when heating is prolonged. Varieties differ markedly in their response to the heat treatment. As shown in Table 1.2, the dormancy of most varieties was broken by the 4-day heat treatment at 49°C. Five varieties, however, had under 50% germination even after the treatment. The dormancy of variety Seraup 27 was only slightly broken, but increased to 84% after a 10-day heat treatment at 50°C. Within a range of 50°–65°C, the treatment's duration was more effective in breaking dormancy than the temperature.
+
+1.2.3. Germination
+
+Germination starts when seed dormancy has been broken, the seed absorbs adequate water, and is exposed to a temperature ranging from about l0° to 40°C.
+a. Water absorption. The germination process may be subdivided into imbibition, activation, and post germination growth stages. When soaked, a seed rapidly absorbs water for the first 18 hours. This water intake, caused by imbibition forces, increases the seed’s water content to between 25 and
+35%. Although the duration of this stage is almost independent of temperature, temperature influences water content. Water absorption is not affected by respiratory inhibitors, and the Q 10 value is much lower than 2. Water absorption at the activation stage is negligible compared with that at the imbibition stage. The duration is dependent on temperature and increases at lower temperatures. Germination occurs as a consequence of very active metabolic changes during the activation stage (Takahashi, N. 1965). The water content of the seed at the onset of germination varies with temperature; it ranges from about 30 to 40%. At the end of the activation stage, the white tip of the coleoptile emerges from the ruptured seed coat. This stage is called germination. Subsequently, the coleoptile grows and the first leaf appears.b. Effect of temperature. Temperature has a profound influence on germination by affecting the activation stage and post germination growth. The effects of temperature on germination can be examined in three aspects: temperature, time, and germination percentage. Geographical distribution of indica and japonica rices suggests that the latter may germinate better at low temperatures. In fact, some japonica rices germinate better than indica rices at low temperatures. But it is also true that some other indica rices germinate better at low temperatures than some other japonica rices. Thus, it is difficult to generalize a simple relationship between the two rices. Germination at low temperatures may be complicated by seed dormancy. There is clear evidence that some indica rices, when the dormancy has been broken, can germinate at low temperatures as well as or better than japonica rices. Local selection pressure, related to either cultural practices or local environments. may have caused differential selection of varieties better adapted to low temperature. At 15.6°C, a California variety, Caloro, germinated and grew better than most Japanese varieties tested (Ormrod and Bunter 1961). In California, rice is directly sown into cool-water irrigated fields, while in Japan rice seedlings are grown in the protected nursery beds where high temperatures are maintained. Quite often, traditional varieties in Japan germinate better than improved varieties at low
+temperatures. Before the use of protected nursery beds. those traditional varieties were raised in unprotected nursery beds and thus were inadvertently selected for low temperatures (Toriyama 1962). 
+
+1.3. SEEDLING
+
+1.3.1. Germination and seedling emergence
+
+Germination, defined as the appearance of the white tip of the coleoptile, and subsequent growth of the coleoptile are a continuous phase that occurs within a short time after a seed is placed in soil or water. Seedling emergence is the time when the tip of a seedling emerges from the soil or water surface and, thus, includes both germination and post germination growth. Seedling emergence is an appropriate term for the very beginning of rice growth in the field.
+
+1.3.2. Counting the leaves
+
+The age of a rice plant is conventionally expressed in calendar days after germination or seeding. This is convenient for a particular variety under a particular environment. The calendar day, however, cannot be used when comparing growth under different temperature and water regimes because the rate of leaf development, hence, physiological age, is very much affected by environment. Even for the same location and variety, variable weather conditions affect the rate of seedling growth. Counting leaves on the main culm is the best way to provide a physiologically meaningful age for the rice plant. At germination, the coleoptile emerges and grows about 1 cm. after which the first leaf begins to emerge. The first leaf appears to lack a leaf blade and grows about 2 cm long. The second leaf has a well developed leaf blade and starts to emerge before the first leaf has completed elongation. The third leaf and succeeding leaves emerge after each preceding leaf has fully elongated. Because the first leaf appears to lack a leaf blade, it is sometimes called a prophyll or incomplete leaf. Following this terminology, the second leaf is counted as the first. Hence, special attention must be paid to the method of counting leaves, particularly when the reader refers to works published in Japan. The first leaf, however, is known to have the same anatomical characteristics as succeeding leaves (Hoshikawa 1973). In experiments, the leaf on the main culm is marked with dots of white or red enamel and the observation date is recorded. The nth leaf on the main culm is described as n/0, where 0 implies the main culm. Thus, 3/0 refers to the third leaf
+on the main culm. In this way, the leaf number can be recorded and related to the calendar day. When the first leaf is fully developed, the plant age is counted as 1.0. Similarly, when the second leaf attains its maximum elongation, the plant age is 2.0, and so on. A leaf is considered to have fully developed when the tip of the succeeding leaf emerges. In cases where observations must be made before a leaf’s elongation is complete, leaf age may be estimated by the ratio of the length of an elongating leaf to that of the preceding leaf. For instance, if the 6th leaf is still elongating and its length is estimated at about 50% the length of the 5th leaf, the plant’s age is 5.5. This estimation is, however, subject to error because the two
+leaves are not of the same length. Recording the time of maximum leaf elongation is more accurate.
+
+1.3.3. Seed reserve for seedling growth
+
+At initial stages of seedling growth, growth of the coleoptile and subsequent leaves is largely dependent on the seed reserve — nutrients accumulated in the endosperm. When a seed germinates and grows in the dark, it continues to grow until the tip of the 4th leaf emerges (Fig. 1.10). Darkness induces extraordinary elongation of the mesocotyl (the axis between the node of the coleoptile and the base of the radicle), the coleoptile, the first and second leaves, and the first and second internodes. During postgermination growth in the dark, about 60% of the seed weight is converted to new organs. This 60% is called growth efficiency. The growth efficiency is almost constant over a range of temperatures from 21° to 32°C. In other words, temperature changes the rate of growth but not the efficiency with which the seed reserve is used for growth. In light, photosynthesis contributes to seedling growth even at early stages. Assuming that the growth efficiency value is the same in both light and darkness, and measuring the amount of growth. it is possible to calculate the portions of measured growth contributed by seed reserve and by photosynthesis. In the first week of postgermination growth, with temperature ranging from 22° to 31°C,photosynthesis is responsible for less than 30% of growth. In the second week, it is responsible for more than 84%, and by the third week it totally supports growth. Relative to leaf development, photosynthesis supports 95% of the total growth of a plant at age 3.7. In other words, the rice plant becomes autotrophic at age 3.7. 
+
+1.3.4. Factors affecting seedling growth
+
+a. Temperature. In the first week of postgermination growth. weight growth is very sensitive to temperature. Between 22° and 31°C, the growth
+rate increases linearly as temperature increases, indicating that chemical reactions dominate growth. During this week the seed reserve supports more than 70% of growth, and the breakdown of the seed reserve is enzymatic. Temperature influences growth less after the first week. Relative growth rates
+are about the same at 25°, 28°, and 31°C after the first week, and 22°C is considered subnormal for seedling growth. These results indicate that 25°–30°C is best for seedling growth. Growth may be reasonably good up to 35°C, above which it declines sharply. Above 40°C seedlings may die. The critical minimum temperature for shoot elongation ranges from 7° to 16°C and that for root elongation from 12° to 16°C (Nishiyama 1977). Hence, about 10°C may be considered as the critical minimum for elongation of both shoot and root. These critical temperatures may vary with variety, seed history, and cultural management.
+The elongation of tissue results from two components of cell growth: cell division and cell enlargement. The optimum temperature for cell division of the
+radicle tip is 25°C, and that for cell enlargement, 30°C. The elongation of the radicle as a whole, however, is optimum at 30°C, indicating that cell
+enlargement dominates the elongation. Elongation of the radicle stops below 15°C and above 40°C.
+b. Light. As mentioned earlier, darkness induces elongation of the coleoptile, mesocotyl, and first and second leaves.
+c. Oxygen. Rice seed can germinate under anaerobic conditions but subsequent growth is greatly affected by oxygen supply. In flooded soil where oxygen is
+limited, germination occurs normally, but the coleoptile becomes unusually long and the first leaf, radicle, and nodal roots may not grow at all or their growth may be highly impaired. The elongation of the plumule was accelerated and that of the radicle was highly impaired in water. When rice seed was germinated in sand with adequate moisture and oxygen, the radicle grew faster than the plumule. The radicle and plumule were both retarded under inadequate moisture. The oxygen concentration required for the appearance of the radicle is 2 ppm; for root elongation, 4ppm; for active root elongation and development, more than 5 ppm; and for growth of the first leaf, 5–6 ppm (Mitsuishi 1975). Hence, 5–6 ppm oxygen is necessary for seedling growth after the appearance of the coleoptile. In rice cultivation, appearance of the coleoptile itself is not meaningful unless it is followed by the roots and the first and second leaves. In lowland direct-sowing cultivation, particularly when the seeds are covered with soil, lack of oxygen causes poor seedling emergence. Under such conditions, coating the rice seeds with calcium peroxide is very effective in improving seedling emergence and subsequent growth (Ota and Nakayama 1970, Mitsuishi 1975). In wet soil, calcium peroxide releases molecular oxygen as it reacts with water: Thus, oxygen is made available for seedling growth even in an anaerobic soil.
+d. Water regimes. Seedlings for transplanted rice are normally raised in lowland nurseries. However, experience in northern Japan indicates that uplandgrown seedlings have better rooting ability and, hence, recover more quickly after transplanting. The upland-grown seedlings are shorter, have smaller leaves and
+more highly branched roots, and contain more nitrogen and starch than the lowland-grown seedlings. Reduced leaf surface minimizes water loss
+during the recovery after transplanting. At the same time, high contents of nitrogen and starch help seedlings develop new roots. These characteristics
+appear to result from the water stress imposed on the seedlings in the nursery. Upland-grown seedlings perform well when temperatures are cool at transplanting, the growing period is short, and hence, quick recovery from transplanting is desirable. At low altitudes in the tropics, however, temperatures are favorable for rice growth all year round and growth tends to be excessive. Under such conditions, seedling quality may not have much effect on grain yield. In some parts of the Philippines, seedlings are raised by the dapog method. Presoaked seeds are thickly spread on banana leaves to prevent contact with the soil. Seeds can also be enclosed with wooden frames and spread on a concrete floor. They are watered carefully and, in about 11 days, the thick mat is taken to the field where the seedlings are separated and transplanted. In this method, seedling growth is almost entirely dependent on the seed reserve.
+
+1.4. LEAF
+
+1.4.1. Morphology
+
+A typical rice leaf is composed of the sheath, the blade, the ligule, and the auricles. The sheath is an elongated, ribbon-shaped leaf base rolled into a cylinder that encloses all the younger parts of the shoot. The blade is narrow , flat, and longer than the sheath in all leaves except the second. The ligule is a small, white, triangular scale that looks like a continuation of the sheath. At the base of the blade, i.e. around the junction between the blade and sheath, there is a white band called the collar. A pair of hairy and sickle-shaped auricles are located at the junction between the collar and the sheath. The presence of welldeveloped auricles is often used as a convenient guide for differentiating rice from barnyard grasses, which lack auricles. Some rice varieties, however, lack the ligule and auricles (liguleless rice). Most early- to medium-maturing varieties develop about 10-18 leaves on the main culm. In photoperiod-insensitive varieties the number of leaves is constant under most conditions. For instance, IR747B2-6 develops 13 leaves and Tainan 3, 15 leaves at Los Baños, Philippines, regardless of the planting season. On the other hand, weakly photoperiod-sensitive Peta develops 16–21 leaves and strongly photoperiod-sensitive BPI-76, 13–23 leaves, depending on the planting season. Leaf length increases as leaf number advances. In most varieties, the second or third leaf from the last is the largest. The last leaf is called the flag leaf. In cross section , the blade contains many large and small vascular bundles; stomates are on both sides of the leaf surface, and large air spaces are developed in the midrib. In the sheath, large, well-developed air spaces are found between the vascular bundles. These air spaces are connected to stomates and to air spaces in the culm and roots, constituting an efficient air passage system from shoot to root.
+
+1.4.2. Growth of single leaves
+
+At a given time, the rice plant is composed of leaves that are physiologically different in age and activity. Before the initiation of panicle primordia, a leaf emerges about every 4–5 days; afterwards about every 7–8 days. The rate of leaf emergence is affected by temperature: an increase in temperature speeds leaf emergence. In terms of the temperature summation index (see page 45). the development of one leaf requires about 100 degree-days before the initiation of panicle primordia and about 170 degree-days thereafter. Thus. when the rice plant is grown at 20°C, leaves emerge every 5 days (100 degree-days/20°C = 5 days); when it is grown at 25°C, they emerge every 4 days before panicle primordia initiation. Leaves elongate quickly after emergence, complete their elongation and start functioning. The life span of individual leaves after elongation differs widely among leaves. Upper leaves have longer life spans than lower ones; the flag leaf ha:,
+the longest life span. From the initiation of panicle primordia to around heading,
+the rice plant usually has five leaves that are functioning.
+The rate at which the weight of individual leaves increases follows patterns shown
+in Fig. 1.21. Leaf weignt increases sharply, reaches the maximum, and declines. At early stages of leaf growth, weight increases are associated with elongation.
+After the completion of elongation, the weight continues to increase because of an
+accumulation of proteins and starch and an increase in cell wall materials such as
+hemicellulose. The leaf weight decreases at later stages of growth because proteins, sugars, and starch are translocated to upper leaves. 
+
+1.4.3. Leaf growth of a crop
+
+The leaf growth of a rice crop, as a whole, can be measured in terms of the weight
+of whole leaves per unit of ground area, and of leaf area of whole leaves per unit of
+ground area. Because leaves intercept incident solar radiation, leaf area index
+is widely used in the research of crop photosynthesis and growth analysis.
+Leaf area index (LAI) is defined as:
+sum of the leaf area of all leaves
+ground area of field where the leaves have been collected
+LAI = . (1.1)
+The same unit must be used for both leaf area and ground area. Even though a leaf
+has two surfaces, it is customary to measure only one. In crops such as wheat, all
+the exposed green tissues, including leaf blades, leaf sheaths, and culms, are
+measured for LAI. In rice, however, it is common to measure only the area of leaf
+blades because photosynthesis by sheaths and culms is negligible. LAI values
+imply the magnitude of leaf area relative to ground area. Thus, LAI = 2 means that
+a crop has a leaf area twice as large as the ground area. If all the leaves are arranged
+flat in one plane parallel to the ground with no dead space, the leaves of a crop with
+LAI = 1 covers the ground surface completely. But all the leaves are neither flat
+nor in the same plane. Hence, LAI values greater than 1 are needed to rover the
+ground surface. LAI increases as growth advances and reaches a maximum at
+around heading when the rice plant has its 5 largest leaves. After heading,
+however, LAI declines as the lower leaves die.A rice crop can attain maximum LAI values of 10 or greater at heading time. The
+Because LAI is the sum of the area of whole leaves, it can be analyzed as
+critical LAI value at maximum crop photosynthesis is about 5-6.
+follows:
+LAI = average leaf size × number of leaves per shoot
+× number of shoots per hill (or plant)
+× number of hills (or plants) per unit of ground area. (1.2)
+In agronomic practice, spacing and nitrogen application are the two major
+factors influencing leaf area growth under most conditions. Spacing determines
+the number of hills per unit of ground area, and both nitrogen application and
+spacing affect average leaf size, number of leaves per shoot, and number of shoots
+per hill. In addition, tillering capacity of a variety modifies the influence of spacing
+and nitrogen application.
+Several techniques are available for estimating leaf area (Yoshida et al 1976): 1)
+use of electronically operated area meter, 2) blueprint-gravimetric method, and 3)
+leaf length-width measurement. Recent advances in electronics have produced an
+instrument to accurately measure the area of any irregular shape. The leaf lengthwidth measurement is the easiest among the three and it uses a correction factor
+( K ). The leaf area is given as:
+Leaf area (cm 2 ) = K × length (cm) × width (cm) (1.3)
+The correction factor used for rice leaves ranges from 0.67 to 0.80, depending
+on variety and growth stage. The value of 0.75, however, can be used for all
+growth stages except the seedling stage and maturity. 
+
+1.4.4. Functions of individual leaves
+
+a. Physiologically active centers. The rice plant at any given growth stage is
+composed of leaves of physiologically different ages and this suggests that those
+leaves are different in their contribution to the growth of the whole plant.
+Accumulation of 32 P in plant tissues is usually considered an indication of
+high metabolic activity. When 32 P is absorbed through the roots of solutioncultured rice plants, an accumulation is found in the topmost leaf and the third and
+fourth leaves (Fig. 1.23). In the topmost leaf that is still elongating, a 32 P
+accumulation is associated with a high respiratory rate. This leaf, however, is low
+in photosynthetic activity and depends on the lower leaves for assimilates. In other
+words, the topmost elongating leaf is dependent on the lower leaves. The third or
+fourth fully developed leaf from the top has the highest photosynthetic activity
+among the leaves and exports assimilates to upper leaves. These photosynthetically active leaves are considered the most important for growth of the whole plant
+and are called physiologically active centers (Tanaka 1961a). Any leaf serves as a
+physiologically active center at some point in the plant’s life cycle. Since new
+leaves develop upward as lower leaves die, the physiologically active centers
+move upward as growth advances. Thus, the physiologically active centers may be
+7/0 leaf during the tillering stage, move to 9/0 and 10/0 leaves after panicle
+primordia initiation, and to 10/0 and 11/0 leaves during milky stage.
+b. Division of work among leaves. Leaves are different not only in age but in
+position relative to panicles or roots. Physical distance appears to control the
+direction of assimilate movement. At the milky stage, the flag leaf, 12/0, exports
+assimilates mainly to panicles, whereas the lowest leaf, 8/0, exports a large
+amount of assimilates to the roots (Table 1.7). Thus, grain growth appears to be
+largely dependent on the upper leaves, and root activity is maintained by assimilates sent by the lower leaves. This relationship, however, should not be taken as
+the fixed assignment of individual leaves. There is evidence in other plants that the
+division of work among leaves is flexible (King et al 1967, Rawson and Hofstra
+1969). If, for some reason, the lower leaves are not properly functioning or die, the
+upper leaves may supply assimilates to the roots.
+c. Function of leaf sheath. The leaf sheath contributes very little to photosynthesis but it performs other important functions. Until internode elongation starts
+at around panicle primordia initiation, the culm remains very small, about 1 cm
+long, and the leaf sheath supports the whole plant. Even after the completion of
+internode elongation, the leaf sheath contributes to the breaking strength of the
+shoot by 30 – 60% (Chang 1964). Thus, it functions as a mechanical support to the
+whole rice plant. In addition, it serves as a temporary storage site for starch and
+sugar before heading (Murayama et al 1955, Togari et al 1954). The accumulated
+carbohydrate in the leaf sheath and culm translocates into the grains after heading.
+The estimated contribution of the accumulated carbohydrate to the grain carbohydrate normally ranges from 0 to 40%, depending on the rate of nitrogen
+application and growth duration (see Chapter 7). The accumulated carbohydrate
+also serves as a carbohydrate source for developing tiller buds. In contrast with the
+leaf sheath, leaf blades of healthy rice plants do not accumulate starch; those of
+plants infected with tungro virus accumulate an appreciable amount of starch,
+which can be easily demonstrated by the iodine reaction (Ling 1968). 
+
+1.5 CULM
+
+1.5.1. Morphology
+
+The culm is composed of a series of nodes and internodes. It is enclosed
+within the sheath before heading, and a small portion of the culm right below the
+panicle becomes exposed after heading. The total number of nodes on the main culm is equal to the number of leaves
+developed on the culm plus two, which account for nodes for the coleoptile and
+panicle. Thus, if a variety develops 15 leaves on the main culm, it has 17 nodes.
+Only a few internodes at the top elongate; the rest are short and thickened into a
+solid section. The uppermost internode is the longest, and the internodes decrease
+in length as their distance from the plant base decreases. The total of unelongated
+internodes accounts for only a few centimeters. An elongated internode is conveniently considered as one whose length exceeds 5 mm. The number of elongated
+internodes (ranging from 3 to 8, averaging around 5) varies with variety and
+environment. After heading, the sum of the lengths of elongated internodes
+accounts for a large fraction of plant height.
+The outer diameter of internodes, about 2–6 mm, varies with internode
+position, kind of shoot (main culm or tillers), and environmental conditions.
+In cross section, the internode has a large hollow space called the
+medullary cavity, whose diameter is the inner diameter of the internode. Many
+large vascular bundles are found in the middle portion of the internode tissue. In
+addition, many small vascular bundles are located near the epidermis. In the lower
+elongated internodes, fourth or fifth from the top, many air spaces may be found
+between the vascular bundles. Several plant height characteristics are measured in agronomic investigations:
+plant height, culm height, and crop height. Plant height refers to the longest
+distance between the plant base and the tip of the highest leaf (or panicle,
+whichever is longer). Rice leaves, usually bent, are stretched along the culm axis
+for plant height measurement. Culm height is the length between the plant base and
+the panicle necknode. It is considered a more meaningful measure than plant
+height when lodging resistance is to be examined. Crop height may be defined as
+the length between the ground surface and the highest point of the crop canopy.
+
+1.5.2. Internode elongation
+
+Internode elongation is closely associated with growth duration (Hosoda and
+Iwasaki 1960, Vergara et al 1965). In early- and medium-maturing varieties, it
+usually starts around panicle primordia initiation. In late-maturing varieties, it
+starts before panicle primordia initiation. In photoperiod-sensitive varieties,
+extended photoperiod increases the number and total length of internodes. In
+photoperiod-insensitive varieties. it has no influence on internode elongation. Unusual environments, such as deep seeding and deep water, induce internode
+elongation even at early growth stages. Seed placement 2 cm deep in soil does not
+induce internode elongation but the placement deeper than 3 cm may induce
+elongation of the first and second internodes (Sekiya 1953).
+In deepwater and floating rices, internode elongation occurs in response to
+increased water depth. The maximum observed rate of internode elongation is 25
+cm/day but about 2–10 cm/day is more common (Vergara et al 1976).
+1.5.3. Culm characteristics related to lodging
+Physically, lodging can be examined in terms of the bending moment and the
+breaking strength of the culm and sheath (Chang 1964). The bending moment is
+the product of shoot weight and the height of the main axis (culm height). After
+heading, the panicle weight increases as the grains grow, and hence the bending
+moment increases. If other things are equal, a tall variety has a greater bending
+moment than a short variety because it has a greater culm height.
+The shoot’s breaking strength is greatly affected by 1) length of lower internodes, 2) strength or stiffness of the elongated internodes, and 3) strength and
+tightness of the leaf sheath.
+Lodging usually results from the bending or buckling of the 2 lowest internodes, which have elongated more than 4 cm. The strength of elongated internodes is affected by mechanical strength, chemical composition, and plant nutritional
+status. The mechanical strength is related to culm thickness and tissue strength.
+Partly a varietal character, mechanical strength is modified by growing conditions.
+Increased nitrogen applications, which are essential for high yields, cause elongation of the lower internodes, making the crop more susceptible to lodging.
+Lodging decreases grain yield drastically, particularly when it occurs right after
+heading and when panicles are brought in contact with standing water. The
+beneficial and ill effects of heavy applications of nitrogen present a serious
+dilemma.
+Among organic and inorganic constituents of the culm, holocellulose and
+potassium content are highly correlated with breaking strength, but silica content
+is not related to culm stiffness (Kono and Takahashi 1961a, c). Before heading,
+large amounts of starch accumulate in the culm and sheath. The starch was
+believed to contribute to the shoot’s stiffness (Sato 1959). A later examination,
+however, showed no correlation between starch content and breaking strength
+(Kono and Takahashi 1961a).
+The culm’s mechanical strength is increased by potassium applications, which
+increase its thickness (Noguchi 1940) and maintain high turgor pressure in the cells
+(Kono and Takahashi 1961b). Where lodging is a serious problem, balanced
+fertilization is essential for achieving high yields. The presence of the living leaf
+sheath accounts for about 30–60% of the shoot’s breaking strength. Because
+lodging normally occurs somewhere in the lowest two internodes, the leaf sheaths
+enclosing these internodes must be stiff. These are sheaths of the lower leaves
+during the ripening period. It is important, therefore that cultural practices be
+directed toward preventing the lower leaves from early withering. In spite of work
+done on lodging resistance, the only successful approach to increasing lodging
+resistance has been to develop short varieties. Short varieties, however, are not
+always lodging resistant (Chandler 1969) because other characteristics such as
+culm thickness, tissue strength, and rate of senescence of lower leaves modify the
+breaking strength of the shoot.
+1.6. TILLERING
+1.6.1. Tillering pattern
+Tillers are branches that develop from the leaf axils at each unelongated node of the
+main shoot or from other tillers during vegetative growth. When the fifth leaf on
+the main culm emerges, the first leaf of the tiller comes from the axil of the second
+leaf on that culm. Similarly, when the sixth leaf on the main culm emerges, the first
+leaf of the tiller comes from the axil of the third leaf on that culm. Thus, the n th leaf
+on the main culm and the first leaf of the tiller that emerges from the axil of the
+( n -3)th leaf grow synchronously. This rule applies not only to the main culm but to
+all the tillers.
+On the main culm, the coleoptile and the first leaf normally do not produce
+tillers; tillering usually starts from the second leaf. On each tiller the prophyll
+develops before the first leaf emerges. The prophyll, corresponding to the coleop- tile on the main culm, lacks a blade and is similar to the sheath in structure. The
+prophyll, which is white, is enclosed within the leaf sheath on the main culm and is
+not visible. It is the first leaf that can be seen when a new tiller comes out. Tillers
+may or may not emerge from the prophyll node.
+When the 13th leaf on the main culm emerges, and if tillers come from all except
+the prophyll nodes, there should be a total of 40 tillers: 9 primary, 21 secondary,
+and 10 tertiary (Fig. 1.27). The number of tillers shown in Figure 1.27 gives the
+theoretical maximum under specified conditions. In reality, however, all the tiller
+buds do not necessarily develop into tillers. Some may remain dormant. Spacing,
+light, nutrient supply, and other environmental and cultural conditions affect
+tillering. For example, phosphorus deficiency or deep planting impairs tillering. In
+transplanted rice, about 10–30 tillers may be produced at conventional spacing,
+but only 2–5 may form in direct-seeded rice.
+1.6.2. Synchronous growth of a tiller, a leaf, and toots
+A tiller and roots emerge from the same node at the same time. When the sixth leaf
+emerges, a tiller and roots start emerging from the third node (Fig. 1.28). Similarly
+when the seventh leaf emerges, a tiller and roots come from the fourth node. If
+roots of a seedling are removed when the seventh leaf is about to emerge and the
+plant is placed in culture solution, new roots will come only from the fourth node.
+1.7. ROOTS
+1.7.1. Morphology
+Rice develops a radicle (seminal root), mesocotyl roots, and nodal (or adventitious)
+roots (Fig. 1.29). After germination, one radicle emerges and elongates to a maximum length of
+about 15 cm; it functions until the seventh-leaf stage. Mesocotyl roots emerge from
+the axis between the node of the coleoptile and the base of the radicle. Mesocotyl
+roots develop only under such conditions as deep seeding or when the seed is
+treated with chemicals.
+The rice root system is basically composed of nodal roots. Each node usually
+develops about 5–25 roots. When the development of root, leaf, and tiller is
+examined, it is more convenient to regard an internode rather than a node as a unit
+(Fig. 1.30). A leaf and thin roots emerge from the upper region of the internode
+whereas a tiller and thick roots develop from the internode’s lower region. Roots
+developing directly from the culm’s nodal regions are called primary roots. The
+diameter of the primary roots ranges from 0.5 mm to greater than 1 mm. As
+growth advances, the primary roots develop branched secondary roots, which in turn
+develop tertiary roots, and so on. Under lowland conditions, rice is known to
+develop sixth-order branched roots. The root diameter becomes successively smaller (ranging from 1,000 to 40 µm) as the order of branching increases.
+The formation of root hairs is greatly affected by the root environment. Aerobic
+conditions in upland soils favor root hair formation (Kawata and Ishihara 1959,
+1961, Kawata et a1 1964); the reductive conditions of flooded soils impair it. Rice
+root hairs are about 5–10 µm in diameter and about 50–200 µm long. Most rice
+varieties reach a maximum rooting depth of 1 m or deeper in soft upland soils. In an
+anaerobic environment, such as flooded soils with impaired water percolation, rice
+roots seldom exceed a maximum depth of about 40 cm. Actual root depth found in
+the field is controlled not only by genetic ability but also by environmental
+conditions. Total root length increases as the shoot grows. At heading, it is about
+2–3 km/plant when plants are grown singly in a root box. In an upland field, the
+total root length ranges from 15 to 34 km/m 2 of soil surface. Specific root length
+varies from 10 to 1,000 m/g dry weight. Thick roots are shorter per unit dry weight
+than thin roots. The average length of rice roots is about 300 m/g dry weight, which
+corresponds to a root with a diameter of 0.2 mm. One characteristic of rice roots is the presence of large air spaces in mature roots
+(Fig. 1.3 1). These air spaces are connected with those in the culms and leaves,
+providing an efficient air passage system from shoot to root.
+Root age can be visually classified into different groups based on formation of
+rootlets, as shown in Table 1.8 (Inada 1967). Young roots without rootlets are
+normally milky white in color. As age advances, a larger portion of a root near the
+base successively turns yellow, pale brown, brown, and dark brown in color. The
+tip portion of a growing root, however, usually remains milky white.
+1.7.2. Root-shoot relationships
+Weight growth of the root is closely related to weight growth of the whole plant.
+This relationship is called allometry or relative growth.
+Root dry weight is related to total dry weight of the plant by the following
+formula:
+W R = H W T h , where W R is root dry weight, W T is total dry weight (i.e., shoot dry weight plus
+root dry weight), and H and h are constants. Equation 1.4 can be converted into
+a logarithmic form:
+Log W R = log H + h log W T . (1.5)
+Thus, log W R is a linear function of log W T . The above relationship has been tested
+for different rice varieties under different environmental conditions. One such
+study gives the following formula:
+W R = 0.212 W T
+0.936 (1.6)
+where the weight is expressed in milligrams (Fig. 1.32). Thus, when the plants are
+small (substitute 1 for W T ), W R /W T is about 0.2; W R /W T value approaches 0.1 as the
+plant grows larger (substitute 10 5 for W T ). In other words, the ratio of root dry
+weight to total dry weight ranges from about 0.2 at the seedling stage to about 0.1
+at heading.
+The above relationship between root and total dry weight gives an estimate of
+root mass left in the soil if shoot weight is known. For instance, when a crop
+produces a shoot dry weight of 3 t/ha at heading, a root dry weight of about 330
+kg/ha is left in a recoverable form in the soil. Since it is known for other cereal
+crops that a considerable amount of organic substances is released into the soil
+from roots as root exudates (Barber and Martin 1976), the actual amount of organic matter left in the soil and attributable to root growth should be much
+higher.
+1.7.3. Water and nutrient uptake by single roots
+The tip of a single root is relatively impermeable to water and the region some
+distance away from the tip toward the proximal end also has a low permeability to
+water due to suberization. The entrance of water and salt is most rapid between the
+above two low permeable regions of a root (Fig. 1.33).
+Along the axis of a single rice root, the meristematic region is about 0.25 mm
+from the tip; branched roots are recognizable at 30–40 mm; and considerable
+suberization occurs at about 40–50 mm. Suberization is more intense in regions
+further away from the tip (Kawata and Lai 1968). Water absorption is most active
+between the root tip and the site of branched roots (Fig. 1.34).
+1.7.4. Water and nutrient uptake by old and new roots
+When half of the roots of a rice plant are cut at the base around panicle initiation
+time and the plant is placed in nutrient solution for about 10 days, new roots will
+emerge to replace those lost. The capacity of these new roots to absorb water and
+nutrients can be examined if they are placed in separate nutrient containers
+(Okajima 1960). As shown in Table 1.9, old roots took up about 60% of the water and nutrients
+absorbed by the plant. Even if water and nutrient uptake is expressed on a dry root
+weight basis, the capacity of the old roots is greater. This higher capacity may be
+partly attributed to the tissue’s low nutrient and high sugar content, which favor
+active nutrient uptake. The new roots, however, have a higher oxidizing capacity
+than the old roots.
+1.7.5. Water and nutrient uptake by the root system
+Water shortages are frequently a limiting factor for crop growth in upland fields
+and in rainfed lowland fields.
+When water is supplied uniformly to all the soil profiles, the shallow layers are
+depleted of water first. Plants then take water from increasingly greater depths
+(Fig. 1.35). The rate of water absorption from a given soil volume is proportional to the effective total root length if other conditions are held constant (Gardner
+1960, 1964).
+The high rate of water absorption results in a more rapid decrease in soil water
+potential in the shallow layers. Since the rate of water absorption is also proportional to soil water potential if other things are the same, the water absorption from
+the shallow layers will decrease. At this time, more water is available to the roots
+in the deeper soil profiles, and, hence, more water will be absorbed from these
+layers.
+In the mathematical model presented by Gardner (1960), the root was considered an infinitely long cylinder of uniform radius and water-absorbing properties.
+That is an approximation of the plant’s root and may not always apply to the real
+root. For greater accuracy, the root length should be corrected for root hairs and for
+degree of suberization.
+The total root length is also related to the plant’s capacity to absorb a nutrient.
+For corn plants grown in culture solution, the rate of phosphate uptake was
+proportional to the total root length (Jungk and Barber 1974). Thus, the capacity
+of the plant to absorb water and nutrients is closely related to the total length of the
+root system.
+1.7.6. Measurement of root length and root density
+Measurement of total root length, even in a small sample, is difficult and tedious
+because roots can reach great lengths in even small volumes of soil. In 1966,
+Newman devised an elegant technique by which the total root length can be
+measured with relative ease. Newman’s method, as it is popularly used, uses a grid
+over which a root is randomly spread (Marsh 1971). Consider a grid with a total
+area of 14 × 14 cm 2 and with a regular distance of 14/11 cm between lines (Fig.
+1.36). It is expected that the longer the root that is spread on the grid, the more
+intercepts it will make with the straight lines. Thus, the number of intercepts can be In other words, the number of intercepts gives an estimation of the total root length
+in centimeters. This method can also be used for estimating the length of any
+irregular shape of lines.
+Root length per unit volume of soil is called root density:
+(1.9)
+Thus, the root density has a dimension of cm -2 . It is used as a measure of root
+growth in a field-grown crop. The root density of rice crops ranges from less than 1
+cm -2 in a deep soil horizon to more than 30 cm -2 around the plant base.
+1.7.7. Root characteristics related to drought resistance
+The rice root system can be studied using several techniques: 1) root box, 2) core
+sampling in the field, and 3) monolith. Since drought occurs when there is an
+imbalance between water absorption and transpiration, greater root growth can
+help the plant perform better under a limited water supply. The root-shoot ratio of
+rice varieties can be studied by the root box technique. The ratios range from
+0.05 to 0.3 at heading, and average about 0.1. Under drought conditions, the soil
+starts drying from the surface but the deep soil horizon may remain wet and able to
+supply water to the plant’s roots. Consequently, deep root portions may be more
+meaningful than shallow root portions when the drought resistance of a variety is to
+be examined. For this reason, the deep root-shoot ratio is considered a better
+measure for drought resistance in the field. The deep root-shoot ratio of rice
+varieties is defined as the weight, in milligrams, of roots that are deeper than 30
+cm/gram shoot. It ranges from less than 10 to greater than 80 mg/g. When shallow-rooted lowland and deep-rooted upland varieties are grown in the
+field, there is not much difference between their root densities down to 30 cm
+beneath the soil surface. The differences are greater in the soil horizons below 30
+cm (Table 1.10). This justifies the use of deep root-shoot ratios in the root box
+technique.
+In the field, rice roots grow and extend vertically and laterally. IR20, a
+shallow-rooted, high-tillering variety, has a very high root density around the plant
+base but the root’s growth, both vertically and laterally, is limited (Fig. 1.37). On
+the other hand, OS4, a deep-rooted, low-tillering variety, has a well-spaced lateral
+root distribution and its roots penetrate deeper than those of IR20. Such differences
+may in part account for the differences in drought resistance between the two
+varieties.
+1.8. PHASIC DEVELOPMENT FROM VEGETATIVE TO
+REPRODUCTIVE GROWTH STAGES
+The rice plant initiates panicle primordia when certain physiological and environmental conditions are met. Panicle primordia on top of the culm can be seen under
+a microscope about 30 days before heading. Although the duration from panicle primordia initiation to heading is slightly affected by variety and weather conditions, it is considered almost constant, about 30 days under most conditions.
+Variations in length of time from germination to heading are attributed to variations in duration from germination to panicle primordia initiation. Thus, earlymaturing varieties initiate panicle primordia earlier than late-maturing varieties.
+1.8.1. Response to photoperiod
+a. Introduction, The length of a day, defined as the interval between sunrise and
+sunset, is known as photoperiod. The response of the plant to photoperiod is called
+photoperiodism.
+Rice is basically a short-day plant. It initiates panicle primordia in response to
+short photoperiods. Panicle primordia may be initiated late or they may not
+develop when the plant is subjected to long photoperiods. Strictly speaking,
+however, the rice plant responds to nyctoperiods or the length of night. Under
+natural conditions, a short day implies a long night because a day cycles every 24
+hours. Thus, the term short day can still be used without any practical confusion.
+Rice is now being grown in northeastern China at 53°N, in Central Sumatra on
+the equator, and in New South Wales, Australia, at 35°S. Day length varies widely
+with latitude and with season for a given latitude (Fig. 1.38). At a latitude of 44°N,
+which is close to the practical northern limit for rice cultivation in Japan, day
+length varies from 9 hours to 15 hours 30 minutes. At the equator, however, it
+varies from only 12 hours 6 minutes to 12 hours 8 minutes, the difference being
+only 2 minutes.
+At the early stages of research on photoperiodism, the small seasonal differences in day length in the tropics were thought to be unimportant in controlling
+plant behavior. Later work, however, demonstrated that tropical plants might be
+more sensitive than temperate plants to small differences in day length (Chang,
+J.H. 1968). Rice provides a good example. In Malacca, Malaysia, at a latitude of
+2°N, the difference between the maximum and the minimum day lengths is only 14
+minutes: The variety Siam 29 differentiates this small difference in day length: it
+takes 329 days to flower when planted in January and only 161 days when planted
+in September (Dore 1959). Historically, the northerly movement of rice cultivation in the temperate regions has been made possible by selecting varieties that are
+early maturing, more tolerant of low temperatures, and less sensitive to day length.
+Light as low as several to 100 lx may delay initiation of flower primordia.
+Electric lights installed near the fields may delay flowering. There is some
+evidence that civil twilight in the morning can delay flowering, while that in the
+evening may or may not. Civil twilight is defined as the interval between sunrise or
+sunset and the time when the true position of the center of the sun is 6° below the
+horizon. At this time stars and planets of the first magnitude are just visible and
+darkness forces the suspension of normal outdoor activities. The duration of civil
+twilight varies with locality and time of year; it is about 21-32 minutes long at
+latitudes from 0° to 40°N (Smithsonian Meteorological Tables 1963). The intensity of light during this time ranges between about 10 and 4 lx. b. Basic vegetative phase. The vegetative growth stage is divided into the basic
+vegetative phase (BVP) and the photoperiod-sensitive phase (PSP).
+Because the very young plant is insensitive to photoperiod, the early growth
+stage that must occur before floral initiation can be triggered by short days has been
+termed the BVP. The length of the BVP ranges from 10 to 63 days; a BVP longer
+than 100 days has not yet been found in rice varieties. One simple way to estimate
+the BVP is to subtract 35 days from the growth duration (days to flower) at the
+optimum photoperiod, i.e., the shortest growth duration. This assumes that the
+period from the initiation of panicle primordia to flowering is 35 days (Vergara and
+Chang 1976).
+c. Photoperiod-sensitive phase. After the BVP, the plant enters the PSP during
+which floral initiation can be triggered by short days. The PSP of photoperiodinsensitive varieties is less than 30 days; that of sensitive varieties, longer than 31
+days.Optimum photoperiod and critical photoperiod are terms commonly used to
+characterize the PSP. Optimum photoperiod is the day length at which the duration
+from sowing to flowering is at a minimum. The optimum photoperiod of most
+varieties is about 9–10 hours. A longer or shorter photoperiod delays flowering,
+the delay depending upon the sensitivity of the variety. Critical photoperiod is the
+longest photoperiod at which the plant will flower or the photoperiod beyond
+which it cannot flower. The critical photoperiod of most varieties ranges from 12 to
+14 hours.
+The length of the PSP is usually determined by subtracting the shortest growth
+duration (growth duration at the optimum photoperiod) from the longest growth
+duration (growth duration at the critical photoperiod) of the variety. Since many
+varieties remain vegetative for a long time if grown under long-day conditions,
+experiments are usually terminated after 200 days, and the PSP of the variety is
+given the value of 200 + . Under continually long photoperiods, some varieties have
+been reported to remain vegetative even after 12 years of growth.
+The length of the PSP is a measure of the variety’s sensitivity to photoperiod.
+200 + 20
+The shorter the critical photoperiod, the longer the PSP. A short optimum photoperiod is also associated with long PSP (Vergara and Chang 1976).
+d. Classification of rice varieties by photoperiodic reactions. Agronomic terms
+such as early, medium, late, aus, or aman are useful only in particular region where the climates are similar. The classification of rice varieties by photoperiodic
+reactions is more rational and should be applicable in a wider range of climates.
+The following practical grouping is suggested (Vergara and Chang 1976).
+Reaction to photoperiod Characteristics
+Insensitive Very short PSP (less than 30 days) and BVP varying from short to
+long
+Weakly sensitive Marked increase in growth duration when photoperiod is longer than
+12 hours; PSP may exceed 30 days but flowering occurs under any
+long photoperiod
+Strongly sensitive Sharp increase in growth duration with increased photoperiod; no
+flowering beyond critical photoperiod; BVP usually short (not more
+than 40 days)
+It should be kept in mind that there is no sharp dividing line between the
+photoperiod-sensitive and photoperiod-insensitive varieties, and any definition
+would be based on arbitrary criteria.
+Table 1.11 lists the photoperiodic reactions for some selected rice varieties and
+breeding lines. To illustrate a continuous variation in photoperiod sensitivity, the
+varieties or lines are listed in increasing order of length of PSP.
+Although the PSP and BVP are shown in Table 1.11, they can be calculated for
+the variety Peta as follows:
+BVP = shortest growth duration - 35
+= 70 -35
+= 35 days (1.10)
+PSP = longest growth duration - shortest growth duration
+= 145 -70
+= 75 days (1.11)
+Optimum photoperiod: 10 hours
+Critical photoperiod: 16 hours
+e. Agronomic implications of photoperiodism. Photoperiod-insensitive varieties can flower and ripen throughout the year provided irrigation water is
+available. Thus, the use of photoperiod-insensitive varieties makes the planning of
+rice cultivation more flexible and more suitable to the multiple cropping systems
+characteristic of progressive agriculture.
+On the other hand, the photoperiod sensitivity of rice varieties continues to be a
+useful characteristic under certain environments. Floating rice is planted early in
+the season when the soil can still be worked. It matures when the annual flood
+waters recede, about 180-200 days after sowing. A variety with such a long
+growth period must be photoperiod sensitive. So far, there is no known tropical
+variety that has a long growth period and is insensitive to photoperiod (Vergara and
+Chang 1976 Photoperiod sensitivity may function as a safety mechanism when the onset of
+the rainy season is considerably delayed (Oka 1958). In most of tropical Asia, the
+onset of the rainy season is unpredictable and varies from year to year, whereas its
+end is fairly fixed. Thus, when planted late, a photoperiod-sensitive variety may
+still mature at its usual time regardless of shortened growing periods. On the other
+hand, a photoperiod-insensitive variety requires a specific growing time before
+flowering, and hence, maturity. Thus, such a variety will suffer from water stress
+at later growth stages after the rain ceases.
+Most traditional rice varieties in the tropics are sensitive to photoperiod, have
+long maturity periods, and are tall. When they are grown with high levels of
+applied nitrogen, they tend to lodge at later growth stages, and their grain yields
+are extremely low. When these varieties are planted later than usual, they have a
+shorter growth duration and usually are shorter in height, and consequently,
+have increased lodging resistance.
+Table 1.12 shows the results of delayed-planting experiments using
+photoperiod-sensitive varieties. The September transplanting, 2 months later than
+usual, gave the highest yield for all varieties. Delayed planting of photoperiodsensitive traditional indica rice varieties prevented excessive growth and lodging,
+and resulted in high grain yields.
+1.8.2. Response to temperature
+a. The temperature summation concept. Temperature summation is a summation
+of daily mean temperatures over a certain period of growth or development. When
+the temperature drops to a certain level, growth or development may stop.
+Temperatures below this threshold are considered ineffective.
+TWO ways of calculating temperature summation have been used for rice
+(Asakuma 1958, Copeland 1924, Nagai 1962):
+Temperature summation = (Daily mean temperature) (1.12)
+Temperature summation = (Daily mean temperature
+- threshold temperature). (1.13) become commercially available and are being used for many such studies.
+The responses of four photoperiod-insensitive varieties to constant temperatures
+are shown in Figure 1.39. There are clear varietal differences in the number of days
+to heading for each temperature in terms of temperature summation or heat
+requirement. Yukara, a variety from northern Japan, has a much lower temperature summation value than IR8 and IR26, both tropical varieties. The shape of the
+response curves is basically the same and typical for many other crops. Within a
+daily mean temperature range of 21°-30°C. the number of days to heading is not
+linearly related to temperature. When temperature drops from 24° to 21°C, there is
+a sharp increase in days to heading. For example, the number of days to heading
+for IR26 increases from 96 days at 24°C to 134 days at 21°C. In other words, a
+temperature drop by 1°C causes a 13-day delay in heading. When the temperature
+is increased above 24°C, however, days to heading decreases to 91 days at 27°C
+and to 86 days at 30°C. In other words, a temperature rise of 1°C above 24°C
+shortens the number of days to heading by less than 2 days, These results appear to
+indicate that temperatures above 24°C are much less effective than those below
+24°C, suggesting the existence of a ceiling temperature. This idling effect of high
+temperature on growth duration is similar to that observed in the field. When
+IR747B2-6 is grown in the field throughout the year at Los Baños, Philippines,
+where monthly mean temperatures change from 25.3°C in January to 29.4°C in
+May, it matures in 95 days regardless of planting time.
+A generalized relationship between temperature and length of time required to
+complete development is shown in Figure 1.40. The curve indicates a temperature
+below which the plant will not grow. Also, there is an intermediate optimum
+temperature that permits the most rapid development.
